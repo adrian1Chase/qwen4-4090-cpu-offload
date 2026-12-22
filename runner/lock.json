@@ -1,0 +1,34 @@
+{
+  "llama_cpp": {
+    "tag": "b13171",
+    "commit": "88405c1afe4557e6e90e078650d94d61a3a568aa",
+    "win_cpu_sha256": "5d91f747a77f5418ba825ec7f6b7a51c31fdbada720a51ad6ba3c3982525fbef"
+  },
+  "q4": {
+    "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+    "rev": "9bf175881f7277a5721b020e78d42b0983b07cb1",
+    "files": [
+      {
+        "name": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+        "size": 23664328800,
+        "sha256": "d37d19099ff3c2eebc58c0bea9e0919fb4a1a4697d61e6081660762489b5f433"
+      },
+      {
+        "name": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+        "size": 11520258240,
+        "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+      }
+    ]
+  },
+  "tiny": {
+    "repo": "ggml-org/models",
+    "rev": "499bc8821c6b12b4e53c5bffcb21ec206f212d81",
+    "files": [
+      {
+        "name": "tinyllamas/stories260K.gguf",
+        "size": 1185376,
+        "sha256": "270cba1bd5109f42d03350f60406024560464db173c0e387d91f0426d3bd256d"
+      }
+    ]
+  }
+}
