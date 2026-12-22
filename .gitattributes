@@ -1,0 +1,3 @@
+# Preserve the exact bytes of raw records, logs and reference tables.
+* -text
+*.png binary
