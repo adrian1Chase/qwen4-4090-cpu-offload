@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1010" width="1240" height="1010" role="img" aria-labelledby="t d">
+<title id="t">Qwen4 35B time to first content and completion</title>
+<desc id="d">512 input tokens, 0 CPU expert layers, first 182.4 ms, complete 1056.8 ms. 512 input tokens, 4 CPU expert layers, first 356.6 ms, complete 1380.1 ms. 512 input tokens, 8 CPU expert layers, first 470.0 ms, complete 1632.3 ms. 4096 input tokens, 0 CPU expert layers, first 765.9 ms, complete 1678.7 ms. 4096 input tokens, 4 CPU expert layers, first 1731.1 ms, complete 2783.0 ms. 4096 input tokens, 8 CPU expert layers, first 2625.0 ms, complete 3826.1 ms.</desc>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1240" height="1010" rx="0" fill="#f6f9f8"/>
+<rect x="0" y="0" width="12" height="1010" rx="0" fill="#006e66"/>
+<text x="56" y="59" font-size="23" font-weight="700" text-anchor="start" fill="#006e66">SILICON &amp; AI PULSE     /     QWEN4 35B</text>
+<text x="1180" y="59" font-size="23" font-weight="600" text-anchor="end" fill="#49606a">RTX 4090   ·   UD-Q4_K_M</text>
+<text x="54" y="132" font-size="56" font-weight="700" text-anchor="start" fill="#102c39">How long did the reply take?</text>
+<circle cx="69" cy="191" r="11" fill="#006e66"/>
+<text x="96" y="200" font-size="28" font-weight="700" text-anchor="start" fill="#006e66">First text</text>
+<rect x="300" y="181" width="20" height="20" rx="3" fill="#b1491f"/>
+<text x="337" y="200" font-size="28" font-weight="700" text-anchor="start" fill="#b1491f">128 tokens complete</text>
+<text x="1180" y="200" font-size="26" font-weight="400" text-anchor="end" fill="#49606a">Seconds from request start</text>
+<rect x="48" y="240" width="1130" height="1" rx="0" fill="#d4e1df"/>
+<text x="56" y="285" font-size="30" font-weight="700" text-anchor="start" fill="#102c39">4,096 input tokens</text>
+<rect x="236" y="319" width="2" height="246" rx="0" fill="#d4e1df"/>
+<rect x="459" y="319" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="459" y="285" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">1 s</text>
+<rect x="682" y="319" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="682" y="285" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">2 s</text>
+<rect x="905" y="319" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="905" y="285" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">3 s</text>
+<rect x="1128" y="319" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="1128" y="285" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">4 s</text>
+<text x="56" y="378" font-size="27" font-weight="600" text-anchor="start" fill="#102c39">0 layers</text>
+<rect x="236" y="367" width="892" height="6" rx="2" fill="#dde6e5"/>
+<rect x="236" y="366" width="171" height="8" rx="3" fill="#81c6bb"/>
+<rect x="407" y="366" width="203" height="8" rx="3" fill="#e9ab87"/>
+<circle cx="407" cy="370" r="11" fill="#006e66"/>
+<rect x="600" y="360" width="20" height="20" rx="3" fill="#b1491f"/>
+<text x="407" y="349" font-size="29" font-weight="700" text-anchor="middle" fill="#006e66">0.77</text>
+<text x="610" y="349" font-size="29" font-weight="700" text-anchor="middle" fill="#b1491f">1.68</text>
+<text x="56" y="465" font-size="27" font-weight="600" text-anchor="start" fill="#102c39">4 layers</text>
+<rect x="236" y="454" width="892" height="6" rx="2" fill="#dde6e5"/>
+<rect x="236" y="453" width="386" height="8" rx="3" fill="#81c6bb"/>
+<rect x="622" y="453" width="235" height="8" rx="3" fill="#e9ab87"/>
+<circle cx="622" cy="457" r="11" fill="#006e66"/>
+<rect x="847" y="447" width="20" height="20" rx="3" fill="#b1491f"/>
+<text x="622" y="436" font-size="29" font-weight="700" text-anchor="middle" fill="#006e66">1.73</text>
+<text x="857" y="436" font-size="29" font-weight="700" text-anchor="middle" fill="#b1491f">2.78</text>
+<text x="56" y="552" font-size="27" font-weight="600" text-anchor="start" fill="#102c39">8 layers</text>
+<rect x="236" y="541" width="892" height="6" rx="2" fill="#dde6e5"/>
+<rect x="236" y="540" width="585" height="8" rx="3" fill="#81c6bb"/>
+<rect x="821" y="540" width="268" height="8" rx="3" fill="#e9ab87"/>
+<circle cx="821" cy="544" r="11" fill="#006e66"/>
+<rect x="1079" y="534" width="20" height="20" rx="3" fill="#b1491f"/>
+<text x="821" y="523" font-size="29" font-weight="700" text-anchor="middle" fill="#006e66">2.63</text>
+<text x="1089" y="523" font-size="29" font-weight="700" text-anchor="middle" fill="#b1491f">3.83</text>
+<rect x="48" y="576" width="1130" height="1" rx="0" fill="#d4e1df"/>
+<text x="56" y="621" font-size="30" font-weight="700" text-anchor="start" fill="#102c39">512 input tokens</text>
+<rect x="236" y="655" width="2" height="246" rx="0" fill="#d4e1df"/>
+<rect x="459" y="655" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="459" y="621" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">1 s</text>
+<rect x="682" y="655" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="682" y="621" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">2 s</text>
+<rect x="905" y="655" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="905" y="621" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">3 s</text>
+<rect x="1128" y="655" width="2" height="246" rx="0" fill="#d4e1df"/>
+<text x="1128" y="621" font-size="23" font-weight="500" text-anchor="middle" fill="#49606a">4 s</text>
+<text x="56" y="714" font-size="27" font-weight="600" text-anchor="start" fill="#102c39">0 layers</text>
+<rect x="236" y="703" width="892" height="6" rx="2" fill="#dde6e5"/>
+<rect x="236" y="702" width="41" height="8" rx="3" fill="#81c6bb"/>
+<rect x="277" y="702" width="195" height="8" rx="3" fill="#e9ab87"/>
+<circle cx="277" cy="706" r="11" fill="#006e66"/>
+<rect x="462" y="696" width="20" height="20" rx="3" fill="#b1491f"/>
+<text x="277" y="685" font-size="29" font-weight="700" text-anchor="middle" fill="#006e66">0.18</text>
+<text x="472" y="685" font-size="29" font-weight="700" text-anchor="middle" fill="#b1491f">1.06</text>
+<text x="56" y="801" font-size="27" font-weight="600" text-anchor="start" fill="#102c39">4 layers</text>
+<rect x="236" y="790" width="892" height="6" rx="2" fill="#dde6e5"/>
+<rect x="236" y="789" width="80" height="8" rx="3" fill="#81c6bb"/>
+<rect x="316" y="789" width="228" height="8" rx="3" fill="#e9ab87"/>
+<circle cx="316" cy="793" r="11" fill="#006e66"/>
+<rect x="534" y="783" width="20" height="20" rx="3" fill="#b1491f"/>
+<text x="316" y="772" font-size="29" font-weight="700" text-anchor="middle" fill="#006e66">0.36</text>
+<text x="544" y="772" font-size="29" font-weight="700" text-anchor="middle" fill="#b1491f">1.38</text>
+<text x="56" y="888" font-size="27" font-weight="600" text-anchor="start" fill="#102c39">8 layers</text>
+<rect x="236" y="877" width="892" height="6" rx="2" fill="#dde6e5"/>
+<rect x="236" y="876" width="105" height="8" rx="3" fill="#81c6bb"/>
+<rect x="341" y="876" width="259" height="8" rx="3" fill="#e9ab87"/>
+<circle cx="341" cy="880" r="11" fill="#006e66"/>
+<rect x="590" y="870" width="20" height="20" rx="3" fill="#b1491f"/>
+<text x="341" y="859" font-size="29" font-weight="700" text-anchor="middle" fill="#006e66">0.47</text>
+<text x="600" y="859" font-size="29" font-weight="700" text-anchor="middle" fill="#b1491f">1.63</text>
+<rect x="48" y="921" width="1130" height="1" rx="0" fill="#d4e1df"/>
+<text x="56" y="957" font-size="24" font-weight="400" text-anchor="start" fill="#49606a">Layer counts refer to experts on the CPU. The embedding table stays on the CPU.</text>
+<text x="56" y="989" font-size="24" font-weight="400" text-anchor="start" fill="#49606a">Each mark is a median of five requests. The prompt cache was disabled.</text>
+</g></svg>
