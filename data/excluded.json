@@ -1,0 +1,16 @@
+{
+  "action": "Excluded in full. Added -lv 4 and restarted all groups.",
+  "attempt": 1,
+  "counts": {
+    "measure": 10,
+    "probe": 6,
+    "probe-warm": 6,
+    "warm": 2
+  },
+  "error": "RuntimeError: missing or non-decreasing CUDA buffers, inspect logs",
+  "included_measurements": 0,
+  "last_group": "A",
+  "missing_buffers": {},
+  "original_sample_sha256": "c2e68dce8c832e1c5c00bec54f31a4678767d2672c16b2c68db149ab9d265cd1",
+  "status": "interrupted"
+}

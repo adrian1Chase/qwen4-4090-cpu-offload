@@ -1,0 +1,8 @@
+offloaded 42/42 layers to GPU
+CPU_Mapped model buffer size =  2176.00 MiB
+CPU_Mapped model buffer size =   288.00 MiB
+CPU_Mapped model buffer size =  1408.00 MiB
+CPU_Mapped model buffer size =   176.00 MiB
+CPU_Mapped model buffer size =   333.44 MiB
+CPU_Mapped model buffer size = 10986.57 MiB
+CUDA0 model buffer size = 17609.78 MiB
